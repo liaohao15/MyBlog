@@ -1,0 +1,10 @@
+# Hexo 自动生成文件
+node_modules/
+public/
+.deploy_git/
+.DS_Store
+*.log
+*.tmp
+
+# 系统缓存
+Thumbs.db

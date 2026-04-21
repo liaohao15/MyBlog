@@ -1,0 +1,76 @@
+title: 我的技术与生活——快乐的小站
+# 左侧栏名字
+author_name: 廖昊
+
+# 左侧栏标签，只能两个
+tag1: 中二
+tag2: 喜欢美食
+
+# 左侧栏Github连接
+github_url: https://github.com/Aizener
+
+# 左侧栏座右铭，分两句
+motto_prev: "但愿认得你眼睛"
+motto_last: "追寻的路永不弯，纵使多遥远"
+
+# 小站部署日期（运营时间）
+public_date: 2025-10-09
+
+# 左侧栏菜单（已添加Unity笔记导航）
+menu:
+  - [小站首页, '/', 'icon-shouye']
+  - [个人日志, '/log', 'icon-rizhi']
+  - [友情链接, '/link', 'icon-youqinglianjie']
+  - ['关于自己', '/about', 'icon-guanyuwomen']
+  - ['我的工具', '/tools', 'icon-gongju']
+  - [Unity笔记, '/unityNotes', 'icon-biji']  # 新增的Unity笔记导航
+
+# 友情连接：头像、名字、链接
+links:
+  # 格式：['/文件夹路径/文件名.后缀', '名字', '链接']
+  - ['/UnityStudy/images/touxiang/TouXiang.png', '廖昊', 'https://hexo.io/zh-cn/']
+
+# 右侧栏公告
+notice: Hello~大噶好。唔系可乐爱宅着，欢迎你们来到我的博客小站，希望能在这里收获到有用的东西哦！
+
+# 右侧音乐列表：歌名、作者、链接、封面
+musics:
+  - ['安河桥', '宋冬野', 'http://ting6.yymp3.net:82/new25/songdongye/11.mp3', 'https://img2.baidu.com/it/u=1260056724,1076343118&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=500']
+  - ['卡布达', '暂无', '/music/kabuda.mp3', 'https://img2.baidu.com/it/u=705831265,2862720033&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=500']
+
+# 个人介绍
+likes:
+  - 姓名：廖昊
+  - 年龄：19
+  - 性别：♂
+  - 家乡：湖南长沙
+  - 现居住地：湖南长沙
+  - 职业：Web前端开发
+  - 喜欢：打游戏，游泳，下象棋
+
+# 工具配置：封面，标题，介绍，链接
+tools:
+  - ['https://coke-cola.gitee.io/resume-page/assets/dark-f439b888.jpeg', '在线简历生成器', '一个免费的在线简历生成工具', 'https://coke-cola.gitee.io/resume-page/#/']
+
+# 右侧栏网站信息
+copyright: 蜀ICP备2022005384号-1
+
+# 是否开启文章评论 Valine
+comments:
+  enable: true
+  appId: 'Pf8zCXGEH1qsprnWfikVVujL-gzGzoHsz'
+  appKey: 'qOqoiUHhH1TGtLRUYURkLRQX'
+  placeholder: '请留下你宝贵的意见吧~'
+  meta: ['nick']
+  recordIP: true
+  visitor: true
+  enableQQ: true
+
+# 纪念模式
+gray: none
+
+# 日志篇幅设置
+log_text_num: 1000
+
+# 版本号
+version: 1.0.2
